@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software when reusing the experiment implementation."
+title: "Historical ranking feedback: reproducible illustrations"
+type: software
+authors:
+  - family-names: JafariNodeh
+    given-names: Mahyar
+    email: mahyarjn@mit.edu
+repository-code: "https://github.com/mahyarjn80/historical-ranking-feedback"
